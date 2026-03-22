@@ -1,0 +1,86 @@
+# ====================
+# Frontend (Vue 3 + Vite)
+# ====================
+
+# Dependencies
+frontend/node_modules/
+
+# Build output
+frontend/dist/
+frontend/.vite/
+
+# Environment files (keep .env.example if you create one)
+frontend/.env
+frontend/.env.local
+frontend/.env.production
+frontend/.env.production.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ====================
+# Backend (Java Spring Boot / Maven)
+# ====================
+
+# Build output
+backend/target/
+
+# Compiled class files
+*.class
+
+# Package files
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Maven
+backend/.mvn/wrapper/maven-wrapper.jar
+
+# ====================
+# IDE / Editor
+# ====================
+
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# ====================
+# OS
+# ====================
+
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ====================
+# Logs & Temp
+# ====================
+
+*.log
+*.tmp
+*.temp
+*.bak
+*.orig
+
+# ====================
+# Security (if any)
+# ====================
+
+*.pem
+*.key
+credentials.json
+secrets.json

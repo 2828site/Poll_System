@@ -1,0 +1,2 @@
+-- Initial admin user (password: admin123)
+-- This is handled by AuthService.initAdmin() at runtime
